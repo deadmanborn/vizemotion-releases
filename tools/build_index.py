@@ -21,7 +21,8 @@ TOKEN = os.environ.get("GITHUB_TOKEN", "")
 SITE = "https://vizemotion.com/lab/{slug}/"
 NAMES = {"measure": "VE Measure", "pivot": "VE Pivot Placer", "clean": "VE Clean", "gutter": "VE Gutter",
          "scene-doctor": "VE Scene Doctor", "max-agent": "VE Max Agent", "panels": "VE Panels", "roof": "VE Roof",
-         "manager": "VE Manager"}
+         "manager": "VE Manager",
+         "smart-panel": "VE Smart Panel"}
 TAG = re.compile(r"^ve-([a-z-]+?)-(\d+(?:\.\d+)+)$")
 
 
