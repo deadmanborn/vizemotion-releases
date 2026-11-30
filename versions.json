@@ -57,7 +57,7 @@
     "date": "2026-11-10"
   },
   "smart_panel": {
-    "name": "VE Smart-Panel",
+    "name": "VE Smart Panel",
     "page": "https://vizemotion.com/lab/ve-smart-panel/",
     "test": "0.1.1",
     "download_test": "https://github.com/deadmanborn/vizemotion-releases/releases/download/ve-smart-panel-0.1.1/ve-smart-panel-0.1.1.mzp",
