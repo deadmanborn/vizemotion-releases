@@ -40,12 +40,12 @@
       "page": "https://vizemotion.com/lab/ve-pivot/",
       "channels": {
         "stable": {
-          "version": "0.6.14",
-          "tag": "ve-pivot-0.6.14",
-          "zip": "ve-pivot-0.6.14.zip",
-          "url": "https://github.com/deadmanborn/vizemotion-releases/releases/download/ve-pivot-0.6.14/ve-pivot-0.6.14.zip",
-          "date": "2026-11-16",
-          "notes": "Working pivot only on its own tab (no jumps), Place Working Pivot, dots hit the corners after the pivot is turned, new Rotate tab: Align Pivot to Object, Copy rotation, Place on face. Surface tools in"
+          "version": "0.6.16",
+          "tag": "ve-pivot-0.6.16",
+          "zip": "ve-pivot-0.6.16.zip",
+          "url": "https://github.com/deadmanborn/vizemotion-releases/releases/download/ve-pivot-0.6.16/ve-pivot-0.6.16.zip",
+          "date": "2026-12-03",
+          "notes": "Toolbar and menu icon (VE Manager 0.7.8 or newer shows it)"
         }
       }
     },
@@ -56,12 +56,12 @@
       "page": "https://vizemotion.com/lab/ve-scene-doctor/",
       "channels": {
         "stable": {
-          "version": "0.6.9",
-          "tag": "ve-scene-doctor-0.6.9",
-          "zip": "ve-scene-doctor-0.6.9.zip",
-          "url": "https://github.com/deadmanborn/vizemotion-releases/releases/download/ve-scene-doctor-0.6.9/ve-scene-doctor-0.6.9.zip",
-          "date": "2026-11-10",
-          "notes": "After testing: many bugs fixed and changes reported by users"
+          "version": "0.6.10",
+          "tag": "ve-scene-doctor-0.6.10",
+          "zip": "ve-scene-doctor-0.6.10.zip",
+          "url": "https://github.com/deadmanborn/vizemotion-releases/releases/download/ve-scene-doctor-0.6.10/ve-scene-doctor-0.6.10.zip",
+          "date": "2026-12-03",
+          "notes": "Toolbar and menu icon (VE Manager 0.7.8 or newer shows it)"
         }
       }
     }
