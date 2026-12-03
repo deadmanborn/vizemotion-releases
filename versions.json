@@ -7,9 +7,9 @@
     "download_zip": "https://github.com/deadmanborn/vizemotion-releases/releases/download/ve-clean-1.78.1/ve-clean-1.78.1.zip",
     "notes": "Toolbar and menu icon (VE Manager 0.7.8 or newer shows it)",
     "date": "2026-12-03",
-    "test": "2.1",
-    "download_test": "https://github.com/deadmanborn/vizemotion-releases/releases/download/ve-clean-2.1/ve-clean-2.1.mzp",
-    "download_zip_test": "https://github.com/deadmanborn/vizemotion-releases/releases/download/ve-clean-2.1/ve-clean-2.1.zip"
+    "test": "2.2.1",
+    "download_test": "https://github.com/deadmanborn/vizemotion-releases/releases/download/ve-clean-2.2.1/ve-clean-2.2.1.mzp",
+    "download_zip_test": "https://github.com/deadmanborn/vizemotion-releases/releases/download/ve-clean-2.2.1/ve-clean-2.2.1.zip"
   },
   "manager": {
     "name": "VE Manager",
