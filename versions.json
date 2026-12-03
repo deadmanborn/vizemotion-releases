@@ -2,14 +2,14 @@
   "clean": {
     "name": "VE Clean",
     "page": "https://vizemotion.com/lab/ve-clean/",
+    "stable": "1.78.1",
+    "download": "https://github.com/deadmanborn/vizemotion-releases/releases/download/ve-clean-1.78.1/ve-clean-1.78.1.mzp",
+    "download_zip": "https://github.com/deadmanborn/vizemotion-releases/releases/download/ve-clean-1.78.1/ve-clean-1.78.1.zip",
+    "notes": "Toolbar and menu icon (VE Manager 0.7.8 or newer shows it)",
+    "date": "2026-12-03",
     "test": "2.1",
     "download_test": "https://github.com/deadmanborn/vizemotion-releases/releases/download/ve-clean-2.1/ve-clean-2.1.mzp",
-    "download_zip_test": "https://github.com/deadmanborn/vizemotion-releases/releases/download/ve-clean-2.1/ve-clean-2.1.zip",
-    "stable": "1.78",
-    "download": "https://github.com/deadmanborn/vizemotion-releases/releases/download/ve-clean-1.78/ve-clean-1.78.mzp",
-    "download_zip": "https://github.com/deadmanborn/vizemotion-releases/releases/download/ve-clean-1.78/ve-clean-1.78.zip",
-    "notes": "Clean tab in sections; uneven scale / Reset XForm, disabled modifiers, ungroup",
-    "date": "2026-10-31"
+    "download_zip_test": "https://github.com/deadmanborn/vizemotion-releases/releases/download/ve-clean-2.1/ve-clean-2.1.zip"
   },
   "manager": {
     "name": "VE Manager",
@@ -32,11 +32,11 @@
   "measure": {
     "name": "VE Measure",
     "page": "https://vizemotion.com/lab/ve-measure/",
-    "stable": "0.7",
-    "download": "https://github.com/deadmanborn/vizemotion-releases/releases/download/ve-measure-0.7/ve-measure-0.7.mzp",
-    "download_zip": "https://github.com/deadmanborn/vizemotion-releases/releases/download/ve-measure-0.7/ve-measure-0.7.zip",
-    "notes": "VE Measure 0.7",
-    "date": "2026-11-03"
+    "stable": "0.7.1",
+    "download": "https://github.com/deadmanborn/vizemotion-releases/releases/download/ve-measure-0.7.1/ve-measure-0.7.1.mzp",
+    "download_zip": "https://github.com/deadmanborn/vizemotion-releases/releases/download/ve-measure-0.7.1/ve-measure-0.7.1.zip",
+    "notes": "Toolbar and menu icon (VE Manager 0.7.8 or newer shows it)",
+    "date": "2026-12-03"
   },
   "pivot": {
     "name": "VE Pivot Placer",
