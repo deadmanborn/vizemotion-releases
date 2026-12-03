@@ -14,11 +14,11 @@
   "manager": {
     "name": "VE Manager",
     "page": "https://vizemotion.com/lab/ve-manager/",
-    "stable": "0.7.6",
-    "download": "https://github.com/deadmanborn/vizemotion-releases/releases/download/ve-manager-0.7.6/ve-manager-0.7.6.mzp",
+    "stable": "0.7.9",
+    "download": "https://github.com/deadmanborn/vizemotion-releases/releases/download/ve-manager-0.7.9/ve-manager-0.7.9.mzp",
     "download_zip": "",
-    "notes": "Links in Discover and the tool list open the page again",
-    "date": "2026-11-20"
+    "notes": "Tool icons in the Vizemotion Tools menu and toolbar; Tools tab: List / Tiles view, version on each tile; Report a bug in tool details",
+    "date": "2026-12-03"
   },
   "max_agent": {
     "name": "VE Max Agent",
