@@ -59,8 +59,8 @@
   "smart_panel": {
     "name": "VE Smart Panel",
     "page": "https://vizemotion.com/lab/ve-smart-panel/",
-    "test": "0.1.4",
-    "download_test": "https://github.com/deadmanborn/vizemotion-releases/releases/download/ve-smart-panel-0.1.4/ve-smart-panel-0.1.4.mzp",
-    "download_zip_test": "https://github.com/deadmanborn/vizemotion-releases/releases/download/ve-smart-panel-0.1.4/ve-smart-panel-0.1.4.zip"
+    "test": "0.1.8",
+    "download_test": "https://github.com/deadmanborn/vizemotion-releases/releases/download/ve-smart-panel-0.1.8/ve-smart-panel-0.1.8.mzp",
+    "download_zip_test": "https://github.com/deadmanborn/vizemotion-releases/releases/download/ve-smart-panel-0.1.8/ve-smart-panel-0.1.8.zip"
   }
 }
